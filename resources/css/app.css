@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply antialiased text-gray-800;
+        -webkit-tap-highlight-color: transparent;
+    }
+}
+
+@layer components {
+    
+    .kids-card {
+        @apply bg-white/95 rounded-[3rem] border-4 border-white shadow-2xl;
+    }
+
+    .btn-3d-jelly {
+        @apply relative flex items-center justify-center w-[4.5rem] h-[4.5rem] rounded-full border-4 border-white text-white text-3xl no-underline transition-all duration-200;
+        background: linear-gradient(135deg, #a855f7, #6366f1);
+        box-shadow: 0 8px 0 #4338ca, 0 15px 20px rgba(99, 102, 241, 0.4);
+        animation: float-magic 3s ease-in-out infinite;
+    }
+    .btn-3d-jelly:hover {
+        transform: scale(1.1) translateY(-4px);
+        box-shadow: 0 10px 0 #4338ca, 0 20px 25px rgba(99, 102, 241, 0.6);
+        filter: brightness(1.1);
+    }
+    .btn-3d-jelly:active {
+        transform: scale(0.95) translateY(8px) !important;
+        box-shadow: 0 0 0 #4338ca, 0 0 10px rgba(99, 102, 241, 0.4) !important;
+        animation: none;
+    }
+
+    .choice-btn-3d {
+        @apply flex items-center justify-center w-full h-20 md:h-24 rounded-2xl text-2xl md:text-4xl font-black cursor-pointer border-4 border-white select-none transition-all duration-150 ease-in-out;
+    }
+    .choice-btn-3d:hover {
+        transform: scale(1.02) translateY(-2px);
+    }
+
+    .color-amber {
+        @apply bg-amber-100 text-amber-900;
+        box-shadow: 0 8px 0 #d97706, 0 12px 15px rgba(217, 119, 6, 0.2);
+    }
+    .color-amber:hover { box-shadow: 0 10px 0 #d97706, 0 15px 20px rgba(217, 119, 6, 0.3); }
+    .color-amber:active {
+        transform: translateY(8px);
+        box-shadow: 0 0 0 #d97706, 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .color-sky {
+        @apply bg-sky-100 text-sky-900;
+        box-shadow: 0 8px 0 #0284c7, 0 12px 15px rgba(2, 132, 199, 0.2);
+    }
+    .color-sky:hover { box-shadow: 0 10px 0 #0284c7, 0 15px 20px rgba(2, 132, 199, 0.3); }
+    .color-sky:active {
+        transform: translateY(8px);
+        box-shadow: 0 0 0 #0284c7, 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .color-emerald {
+        @apply bg-emerald-100 text-emerald-900;
+        box-shadow: 0 8px 0 #059669, 0 12px 15px rgba(5, 150, 105, 0.2);
+    }
+    .color-emerald:hover { box-shadow: 0 10px 0 #059669, 0 15px 20px rgba(5, 150, 105, 0.3); }
+    .color-emerald:active {
+        transform: translateY(8px);
+        box-shadow: 0 0 0 #059669, 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .color-purple {
+        @apply bg-purple-100 text-purple-900;
+        box-shadow: 0 8px 0 #7c3aed, 0 12px 15px rgba(124, 58, 237, 0.2);
+    }
+    .color-purple:hover { box-shadow: 0 10px 0 #7c3aed, 0 15px 20px rgba(124, 58, 237, 0.3); }
+    .color-purple:active {
+        transform: translateY(8px);
+        box-shadow: 0 0 0 #7c3aed, 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .choice-correct {
+        @apply bg-green-500 text-white border-green-400 !important;
+        box-shadow: 0 4px 0 #16a34a !important;
+        transform: translateY(4px) !important;
+    }
+
+    .choice-wrong {
+        @apply bg-red-500 text-white border-red-400 opacity-40 pointer-events-none !important;
+        box-shadow: 0 4px 0 #dc2626 !important;
+        transform: translateY(4px) !important;
+    }
+}
+
+@layer utilities {
+    @keyframes float-magic {
+        0%, 100% { transform: translateY(0) rotate(0deg); }
+        50% { transform: translateY(-8px) rotate(3deg); }
+    }
+    
+    .animate-float {
+        animation: float-magic 3s ease-in-out infinite;
+    }
+}
